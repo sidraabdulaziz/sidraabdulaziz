@@ -1,10 +1,10 @@
-<h1 align="center">Sidra DevLab</h1>
+<h1 align="center">Sidra Aziz</h1>
 <p align="center"><strong>Backend Developer · PHP & Laravel</strong></p>
 <p align="center">Database Architecture · REST APIs · Business Applications</p>
 <p align="center">
   <a href="https://www.fiverr.com/s/jyo2807"><strong>Hire on Fiverr</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/sidra-abdul-aziz/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/SidraDevLab?tab=repositories"><strong>Repositories</strong></a>
+  <a href="https://github.com/sidraabdulaziz?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
 ---
@@ -26,39 +26,39 @@ I am interested in remote backend development opportunities and freelance PHP, L
 
 ## Featured work
 
-### [Velmora — eCommerce Platform](https://github.com/SidraDevLab/velmora-showcase)
+### [Velmora — eCommerce Platform](https://github.com/sidraabdulaziz/velmora-showcase)
 
 **Laravel · PHP · MySQL**
 
 A custom commerce application with a customer storefront, product and inventory management, orders, administration and a web installer. The public showcase documents the architecture and interface previews; the application source is private.
 
-### [Stockroom — Inventory Management](https://github.com/SidraDevLab/inventory-management-system)
+### [Stockroom — Inventory Management](https://github.com/sidraabdulaziz/inventory-management-system)
 
 **Laravel · MySQL · Transactions**
 
-A multi-warehouse inventory demonstration covering stock transfers, purchase receiving, stock adjustments and movement history. [Interactive UI demo](https://sidradevlab.github.io/inventory-management-system/).
+A multi-warehouse inventory demonstration covering stock transfers, purchase receiving, stock adjustments and movement history. [Interactive UI demo](https://sidraabdulaziz.github.io/inventory-management-system/).
 
-### [Schoolline — School Management](https://github.com/SidraDevLab/school-management-system)
+### [Schoolline — School Management](https://github.com/sidraabdulaziz/school-management-system)
 
 **Laravel · MySQL · Academic workflows**
 
-An academic administration demonstration covering students, teachers, attendance, fees, examinations and reporting. [Interactive UI demo](https://sidradevlab.github.io/school-management-system/).
+An academic administration demonstration covering students, teachers, attendance, fees, examinations and reporting. [Interactive UI demo](https://sidraabdulaziz.github.io/school-management-system/).
 
 ## Backend engineering labs
 
 | Project | Technical focus |
 | :--- | :--- |
-| [PHP Debugging Lab](https://github.com/SidraDevLab/php-debugging-lab) | Root-cause analysis, corrected implementations, input validation and regression checks |
-| [Database Engineering Lab](https://github.com/SidraDevLab/database-engineering-lab) | Relational design, advanced SQL, indexing, transactions and PDO |
-| [REST API Development](https://github.com/SidraDevLab/rest-api-development) | Versioned task API, bearer tokens, resource authorization, pagination and Postman |
-| [Ledgerly — Business Management](https://github.com/SidraDevLab/business-management-system) | Invoicing, payments, expenses, inventory, reporting and role-based access |
+| [PHP Debugging Lab](https://github.com/sidraabdulaziz/php-debugging-lab) | Root-cause analysis, corrected implementations, input validation and regression checks |
+| [Database Engineering Lab](https://github.com/sidraabdulaziz/database-engineering-lab) | Relational design, advanced SQL, indexing, transactions and PDO |
+| [REST API Development](https://github.com/sidraabdulaziz/rest-api-development) | Versioned task API, bearer tokens, resource authorization, pagination and Postman |
+| [Ledgerly — Business Management](https://github.com/sidraabdulaziz/business-management-system) | Invoicing, payments, expenses, inventory, reporting and role-based access |
 
 ## Interactive interfaces & analytics
 
 | Project | Explore |
 | :--- | :--- |
-| **Fieldwork UI** — responsive business, commerce, dashboard and component interfaces | [Source](https://github.com/SidraDevLab/frontend-ui-collection) · [Live demo](https://sidradevlab.github.io/frontend-ui-collection/) |
-| **Signal** — interactive chart studio with comparison, filtering, drill-down and export | [Source](https://github.com/SidraDevLab/data-visualization-lab) · [Live demo](https://sidradevlab.github.io/data-visualization-lab/) |
+| **Fieldwork UI** — responsive business, commerce, dashboard and component interfaces | [Source](https://github.com/sidraabdulaziz/frontend-ui-collection) · [Live demo](https://sidraabdulaziz.github.io/frontend-ui-collection/) |
+| **Signal** — interactive chart studio with comparison, filtering, drill-down and export | [Source](https://github.com/sidraabdulaziz/data-visualization-lab) · [Live demo](https://sidraabdulaziz.github.io/data-visualization-lab/) |
 
 These repositories include portfolio demonstrations and sample data. Individual project documentation describes implementation scope, verification and remaining limitations. Static UI demos do not connect to a live backend.
 
@@ -70,4 +70,4 @@ PHP & Laravel bug fixing · Backend development · Database design · REST API d
   <a href="https://www.fiverr.com/s/jyo2807"><strong>Hire me on Fiverr</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/sidra-abdul-aziz/"><strong>Connect on LinkedIn</strong></a>
 </p>
-<p align="center"><sub>Sidra DevLab · Learn. Build. Debug. Innovate.</sub></p>
+<p align="center"><sub>Sidra Aziz · Learn. Build. Debug. Innovate.</sub></p>
